@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>QuickBar</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="/main.js" defer></script>
+  </head>
+  <body>
+    <main class="launcher">
+      <div class="toolbar">
+        <label class="search-pill">
+          <span class="search-icon" aria-hidden="true"></span>
+          <input
+            id="search"
+            type="text"
+            autocomplete="off"
+            autocapitalize="off"
+            spellcheck="false"
+            placeholder="QuickBar Search"
+            aria-label="Search apps, folders, commands, and notes"
+            aria-controls="results"
+          />
+        </label>
+        <nav class="filters" aria-label="Filter results">
+          <button class="filter-button" type="button" data-filter="apps" aria-label="Apps" title="Apps" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>
+          </button>
+          <button class="filter-button" type="button" data-filter="folders" aria-label="Folders" title="Folders" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 7.5A2.5 2.5 0 0 1 6 5h4l2 2h6a2.5 2.5 0 0 1 2.5 2.5v7A2.5 2.5 0 0 1 18 19H6a2.5 2.5 0 0 1-2.5-2.5z"/></svg>
+          </button>
+          <button class="filter-button" type="button" data-filter="commands" aria-label="Actions and commands" title="Actions and commands" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>
+          </button>
+          <button class="filter-button" type="button" data-filter="notes" aria-label="Notes and clipboard" title="Notes and clipboard" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2.5"/><path d="M9 4.5h6M8.5 10h7M8.5 14h7M8.5 18h4"/></svg>
+          </button>
+        </nav>
+      </div>
+      <section id="results" class="results" role="listbox" aria-label="Results">
+        <span id="status" role="status"></span>
+        <div id="result-list"></div>
+      </section>
+    </main>
+  </body>
+</html>
