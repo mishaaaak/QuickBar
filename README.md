@@ -1,4 +1,5 @@
 # QuickBar
+<img width="2688" height="1512" alt="example" src="https://github.com/user-attachments/assets/565308bb-8cb2-445c-97c0-dcda52cfe7cc" />
 
 Ultra-fast, lightweight Spotlight-style launcher for Windows built with **Tauri v2 (Rust)** and featuring a crystal-clear **Liquid Glass** UI.
 
