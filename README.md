@@ -14,7 +14,6 @@ Ultra-fast, lightweight Spotlight-style launcher for Windows built with **Tauri 
 2. Run the installer *(if Windows SmartScreen pops up, click **More info → Run anyway**)*.
 3. Press **`Alt + Space`** anywhere to open QuickBar.
 
-> A portable `quickbar.exe` is also attached in Releases if you don't want to install it.
 
 ## Build from source
 ```bash
